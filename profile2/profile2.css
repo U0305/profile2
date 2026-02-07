@@ -1,0 +1,37 @@
+.site-header {
+background-color:lightblue;
+color:white;
+padding:20px;
+}
+
+.main-content {
+background-color: white;
+padding:20px;
+color:black;
+height:450px;
+}
+
+.site-footer {
+background-color:lightgrey;
+color:grey;
+padding:10px;
+text-align: center;
+}
+
+
+.theme-blue .site-header {
+  background-color: #0d47a1 !important;
+  color: rgba(255, 136, 221, 0.954);
+}
+
+
+.theme-green .site-header {
+  background-color: #1b5e20 !important;
+  color: rgba(255, 236, 31, 0.89)
+}
+
+
+.theme-pink .site-header {
+  background-color: palevioletred !important;
+  color: #c7ddff
+}
